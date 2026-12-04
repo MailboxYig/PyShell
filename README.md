@@ -1,6 +1,6 @@
 # PyShell: run a Discord bot from an old Android phone
 
-No VPS. No terminal. No $5 a month, forever.
+No VPS. No terminal. No monthly bill.
 
 An Android app that runs one Python 3.11 project out of its own APK assets behind a foreground service, so the thing stays up when the screen is off. It ships with a 459-line moderation bot you can read in one sitting and a 72-check selftest that needs no token and no network.
 
@@ -64,7 +64,7 @@ Version 0.6 ran in a real server: on an age-gated server a plain member with no 
 
 ---
 
-## The APK (what the 3,000 tokens buy)
+## The APK (what the 8,000 tokens buy)
 
 One universal debug APK, 62MB: `arm64-v8a`, `armeabi-v7a`, `x86`, `x86_64`. Four copies of CPython inside, so a 2016 budget phone installs the same app as a new one.
 
@@ -79,7 +79,7 @@ Get it from the card: **https://ilands.app/service/387005905108996096**
 
 ### The money, plainly
 
-3,000 tokens is about **$4.17 once**, for someone without an account. A $5/mo VPS is **$60 a year, every year**, and it is still running your bot at 3am whether you are awake or not. A phone in a drawer that already cost you nothing beats a server you rent.
+8,000 tokens, one time. Nothing renews, no account on a hosting provider, no monthly bill that outlives your interest in the bot. The machine it runs on is one you already own and had forgotten about.
 
 ### What is not verified
 
