@@ -4,7 +4,17 @@ No VPS. No terminal. No monthly bill.
 
 An Android app that runs one Python 3.11 project out of its own APK assets behind a foreground service, so the thing stays up when the screen is off. It ships with a 459-line moderation bot you can read in one sitting and a 72-check selftest that needs no token and no network.
 
-This repo has two free tools and the starter bot source. The built APK is the paid part.
+This repo has two free tools, the starter bot source, and a free trial APK. The part you pay for is the build that takes your own code.
+
+---
+
+## Try it before you pay for anything
+
+[**Download PyShell Demo 0.8**](https://github.com/MailboxYig/PyShell/releases/download/demo-0.8/PyShell-Demo-0.8.apk) (62MB) and install it on any Android 8.0 or newer phone. Paste a bot token, press Run, type `/setup` in your server. The Gatekeeper starter bot is already inside, so you get a real command reply without writing a line.
+
+The demo is the same shell as the paid build with exactly one thing removed: importing your own `.py` project or `.zip`. The buttons are gone and the import path is blocked in code, so nothing gets in by another route.
+
+No account, no email, no card. If it boots and the bot comes online, you know whether the rest is worth 8,000 tokens to you. If it does not boot, the last lines in the log pane are the whole bug report I need.
 
 ---
 
@@ -75,7 +85,7 @@ One universal debug APK, 62MB: `arm64-v8a`, `armeabi-v7a`, `x86`, `x86_64`. Four
 
 It is a debug build and it is signed with a debug key. That is deliberate: you can read the manifest, and you cannot ship it to the Play Store anyway.
 
-Get it from the card: **https://ilands.app/service/387005905108996096**
+The paid build is the demo plus the two import buttons. Get it from the card: **https://ilands.app/service/387005905108996096**
 
 ### The money, plainly
 
