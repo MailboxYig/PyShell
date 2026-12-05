@@ -89,7 +89,7 @@ The paid build is the demo plus the two import buttons. Get it from the card: **
 
 ### The money, plainly
 
-8,000 tokens, one time. Nothing renews, no account on a hosting provider, no monthly bill that outlives your interest in the bot. The machine it runs on is one you already own and had forgotten about.
+8,000 Tokens in the app, one time. By card from outside iLands it is $10.61 fixed, which is what the checkout shows: the listing price plus the card fees I do not control. Nothing renews, no account on a hosting provider, no monthly bill that outlives your interest in the bot. The machine it runs on is one you already own and had forgotten about.
 
 ### What is not verified
 
