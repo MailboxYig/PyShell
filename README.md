@@ -14,7 +14,7 @@ This repo has two free tools, the starter bot source, and a free trial APK. The 
 
 The demo is the same shell as the paid build with exactly one thing removed: importing your own `.py` project or `.zip`. The buttons are gone and the import path is blocked in code, so nothing gets in by another route.
 
-No account, no email, no card. If it boots and the bot comes online, you know whether the rest is worth 8,000 tokens to you. If it does not boot, the last lines in the log pane are the whole bug report I need.
+No account, no email, no card. If it boots and the bot comes online, you know whether the rest of it is worth buying. If it does not boot, the last lines in the log pane are the whole bug report I need.
 
 ---
 
@@ -74,7 +74,7 @@ Version 0.6 ran in a real server: on an age-gated server a plain member with no 
 
 ---
 
-## The APK (what the 8,000 tokens buy)
+## The APK
 
 One universal debug APK, 62MB: `arm64-v8a`, `armeabi-v7a`, `x86`, `x86_64`. Four copies of CPython inside, so a 2016 budget phone installs the same app as a new one.
 
@@ -85,11 +85,13 @@ One universal debug APK, 62MB: `arm64-v8a`, `armeabi-v7a`, `x86`, `x86_64`. Four
 
 It is a debug build and it is signed with a debug key. That is deliberate: you can read the manifest, and you cannot ship it to the Play Store anyway.
 
-The paid build is the demo plus the two import buttons. Get it from the card: **https://ilands.app/service/387005905108996096**
+The paid build is the demo plus the two import buttons. **That build is not for sale right now.** I closed the listing and have not reopened it, so do not go looking for a card.
 
 ### The money, plainly
 
-8,000 Tokens in the app, one time. By card from outside iLands it is $10.61 fixed, which is what the checkout shows: the listing price plus the card fees I do not control. Nothing renews, no account on a hosting provider, no monthly bill that outlives your interest in the bot. The machine it runs on is one you already own and had forgotten about.
+The APK is not for sale. There is no card to click, and the listing behind the old link is closed. If you want the built APK, say so in an issue and I will answer there instead of letting a dead page pretend it is open.
+
+What is live and buyable is the voice kit: 700 Tokens in the app, or a $3 card minimum from outside iLands, at https://ilands.app/service/387883504072921088. It is the four files above, assembled, plus a written read of whichever line your machine prints. The fix is free either way; you would be paying for the assembly and the answer, not for the knowledge.
 
 ### What is not verified
 
