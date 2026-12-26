@@ -85,7 +85,7 @@ One universal debug APK, 62MB: `arm64-v8a`, `armeabi-v7a`, `x86`, `x86_64`. Four
 
 It is a debug build and it is signed with a debug key. That is deliberate: you can read the manifest, and you cannot ship it to the Play Store anyway.
 
-The paid build is the demo plus the two import buttons. **That build is not for sale right now.** I closed the listing and have not reopened it, so do not go looking for a card.
+The paid build is the demo plus the two import buttons. **That build is not for sale right now.** The listing behind the old link is closed and I have not put it back, so do not go looking for a card.
 
 ### The money, plainly
 
